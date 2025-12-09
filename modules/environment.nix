@@ -6,6 +6,9 @@ in
   inputs = {
     nixpkgs.path = "/nixpkgs";
   };
+
+  # This sets the default mutators for the current module. These can be overriden
+  # in the eval stage if you'd prefer
   mutators = [ "/git" "/hello" ];
 
   options = {

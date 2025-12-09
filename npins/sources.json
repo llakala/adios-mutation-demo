@@ -1,0 +1,24 @@
+{
+  "pins": {
+    "adios": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "llakala",
+        "repo": "adios"
+      },
+      "branch": "providers-and-consumers",
+      "submodules": false,
+      "revision": "1366f0402fcdbe168e916ec0102c91b6c00c4dd7",
+      "url": "https://github.com/llakala/adios/archive/1366f0402fcdbe168e916ec0102c91b6c00c4dd7.tar.gz",
+      "hash": "sha256-eNaUn10zjyEYvOnLvVwzwhBN2AfcgeThSThZOIc/QPM="
+    },
+    "nixpkgs": {
+      "type": "Channel",
+      "name": "nixpkgs-unstable",
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.05pre909321.677fbe97984e/nixexprs.tar.xz",
+      "hash": "sha256-+0M2w7iQgdSbEyDzJcq1DhOtsDdDBxr7Aymi3UH2kkQ="
+    }
+  },
+  "version": 7
+}
